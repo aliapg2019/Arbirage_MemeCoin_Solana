@@ -1,0 +1,14 @@
+{
+  "name": "solana-arbitrage-bot",
+  "version": "1.0.0",
+  "description": "Arbitrage bot for Solana DEXs using Dexscreener data",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "axios": "^1.6.0",
+    "bignumber.js": "^9.1.2"
+  }
+}

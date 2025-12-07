@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-10T00:11:00.716Z",
+  "config": {
+    "investmentSOL": "0.1",
+    "minLiquidityUSD": "5000",
+    "minSpreadPercent": "0.5"
+  },
+  "opportunities": []
+}

@@ -1,0 +1,146 @@
+{
+  "timestamp": "2025-11-10T13:45:00.384Z",
+  "solPriceUSD": "169.93",
+  "config": {
+    "investmentSOL": "0.25",
+    "minSpreadPercent": "0.5",
+    "minLiquidityUSD": "10000"
+  },
+  "opportunities": [
+    {
+      "tokenSymbol": "7Y2TPe...pump",
+      "tokenAddress": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+      "poolA": {
+        "id": "EegHy8r81wnuRSAmMRUhv8jB7v4yFENRPE2TzJjLk29C",
+        "dex": "meteora",
+        "priceUsd": "0.002176",
+        "liquidityUsd": 18117.06,
+        "baseToken": {
+          "address": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+          "name": "Sachicoin",
+          "symbol": "SACHI"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "poolB": {
+        "id": "Gk9h9HBhSJL6ZRQFmBJXpVW1njwHiKUmgXf9WQmkYzAP",
+        "dex": "raydium",
+        "priceUsd": "0.002228",
+        "liquidityUsd": 18629.15,
+        "baseToken": {
+          "address": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+          "name": "Sachicoin",
+          "symbol": "SACHI"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "spreadPercent": "2.389705882352941176",
+      "impactA_percent": "0.023448892921920002",
+      "impactB_percent": "0.023273765541399699",
+      "investmentSOL": "0.25",
+      "investmentUSD": "42.4825",
+      "proceedsUSD": "43.1711493825115473880454488620678920649699015822618012072",
+      "profitUSD": "0.6886493825115473880454488620678920649699015822618012072",
+      "profitSOL": "0.0040525474166512528",
+      "feesUSD": "0.0457658652477593066947401890511190110760459475297915928"
+    },
+    {
+      "tokenSymbol": "7Y2TPe...pump",
+      "tokenAddress": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+      "poolA": {
+        "id": "J3s2eaBdxaTEJd9NgHAvsRv88PuGSQWmrggyWxoEL587",
+        "dex": "pumpswap",
+        "priceUsd": "0.002189",
+        "liquidityUsd": 201285.51,
+        "baseToken": {
+          "address": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+          "name": "Sachicoin",
+          "symbol": "SACHI"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "poolB": {
+        "id": "Gk9h9HBhSJL6ZRQFmBJXpVW1njwHiKUmgXf9WQmkYzAP",
+        "dex": "raydium",
+        "priceUsd": "0.002228",
+        "liquidityUsd": 18629.15,
+        "baseToken": {
+          "address": "7Y2TPeq3hqw21LRTCi4wBWoivDngCpNNJsN1hzhZpump",
+          "name": "Sachicoin",
+          "symbol": "SACHI"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "spreadPercent": "1.78163544997715852",
+      "impactA_percent": "0.002110559274733685",
+      "impactB_percent": "0.023140484291748872",
+      "investmentSOL": "0.25",
+      "investmentUSD": "42.4825",
+      "proceedsUSD": "42.9239649470767831774413604248279841394163583359487749696",
+      "profitUSD": "0.4414649470767831774413604248279841394163583359487749696",
+      "profitSOL": "0.00259792236260097203",
+      "feesUSD": "0.0455184333804572404178592196444724565960123707066554304"
+    },
+    {
+      "tokenSymbol": "9XgfFW...pump",
+      "tokenAddress": "9XgfFWPxPU6hyDyGtfhC9D6eyRE3RUSgAYKHRznWpump",
+      "poolA": {
+        "id": "4wxifB12KiYJpNNPUPNMzPLdwf5fxXbwknfh5bCcvo46",
+        "dex": "pumpswap",
+        "priceUsd": "0.001802",
+        "liquidityUsd": 224400.68,
+        "baseToken": {
+          "address": "9XgfFWPxPU6hyDyGtfhC9D6eyRE3RUSgAYKHRznWpump",
+          "name": "Remember KitKat",
+          "symbol": "kitkat"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "poolB": {
+        "id": "7iRsi7yrArYRHY3W8gLDkpegVz7BKwcBByWDJ8mdL7gj",
+        "dex": "meteora",
+        "priceUsd": "0.001833",
+        "liquidityUsd": 33832.8,
+        "baseToken": {
+          "address": "9XgfFWPxPU6hyDyGtfhC9D6eyRE3RUSgAYKHRznWpump",
+          "name": "Remember KitKat",
+          "symbol": "kitkat"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        }
+      },
+      "spreadPercent": "1.720310765815760266",
+      "impactA_percent": "0.001893153799712193",
+      "impactB_percent": "0.012734055532776389",
+      "investmentSOL": "0.25",
+      "investmentUSD": "42.4825",
+      "proceedsUSD": "42.9026599309977811177699586983397684760306474224309648577",
+      "profitUSD": "0.4201599309977811177699586983397684760306474224309648577",
+      "profitSOL": "0.00247254711350427304",
+      "feesUSD": "0.0454971070380358169347046633617014699459766240464774423"
+    }
+  ]
+}
